@@ -4,7 +4,7 @@ _English version: [README.md](README.md)_
 
 Весы Mi рассылают каждое измерение прямо в рекламном BLE-пакете. Здесь эта разметка — байт за байтом — и офлайн-разборщик к ней.
 
-![License](https://img.shields.io/github/license/ipanalytics/Xiaomi-Scale-Unlocked-Reverse-Engineering.svg)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 ![Status](https://img.shields.io/badge/status-stable-green.svg)
 ![Python](https://img.shields.io/badge/python-3.10+-blue.svg)
 
@@ -78,4 +78,5 @@ Xiaomi-Scale-Unlocked-Reverse-Engineering/
 
 ## Лицензия
 
-MIT
+MITNC-1.0 (MIT + No Claude) — полный текст в [`LICENSE`](./LICENSE). Сторонние данные и источники сохраняют свои условия.
+

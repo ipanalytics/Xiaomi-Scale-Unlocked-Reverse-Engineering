@@ -4,7 +4,7 @@ _Russian version: [README.ru.md](README.ru.md)_
 
 The Mi weight scale broadcasts every measurement in plain BLE advertisement packets. Here is that layout, byte by byte, and an offline decoder for it.
 
-![License](https://img.shields.io/github/license/ipanalytics/Xiaomi-Scale-Unlocked-Reverse-Engineering.svg)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 ![Status](https://img.shields.io/badge/status-stable-green.svg)
 ![Python](https://img.shields.io/badge/python-3.10+-blue.svg)
 
@@ -78,4 +78,5 @@ The decoder is offline: it turns hex frames into records. Capture frames with an
 
 ## License
 
-MIT
+MITNC-1.0 (MIT + No Claude) — see [`LICENSE`](./LICENSE) for the full text. Third-party data and upstream sources keep their own terms.
+
